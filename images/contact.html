@@ -1,0 +1,404 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Learn more about Colten Ford, his interests, skills, and goals in technology.">
+
+    <title>About & Contact | Colten Ford</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="site-header">
+
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a href="index.html" class="logo">
+                Colten<span>.</span>
+            </a>
+
+            <button class="menu-toggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="projects.html">Projects</a>
+                </li>
+
+                <li>
+                    <a href="contact.html" aria-current="page">
+                        About / Contact
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- PAGE INTRODUCTION -->
+
+        <section class="page-banner">
+
+            <p class="eyebrow">GET TO KNOW ME</p>
+
+            <h1>About Me</h1>
+
+            <p>
+                A little more about who I am, what I enjoy,
+                and where I hope to go in the future.
+            </p>
+
+        </section>
+
+
+        <!-- ABOUT ME -->
+
+        <section class="about-section">
+
+            <div class="about-image">
+
+                <img
+                    src="images/profile.jpg"
+                    alt="Portrait of Colten Ford"
+                    width="500"
+                    height="600"
+                >
+
+            </div>
+
+
+            <div class="about-content">
+
+                <p class="eyebrow">MY STORY</p>
+
+                <h2>Hi, I'm Colten Ford.</h2>
+
+                <p>
+                    I'm someone who enjoys technology,
+                    creativity, and learning how things work.
+                    I've developed an interest in computers
+                    and web development, and I enjoy exploring
+                    the opportunities that technology creates.
+                </p>
+
+                <p>
+                    Through my projects and personal learning,
+                    I've been building my understanding of
+                    website design, coding, and digital tools.
+                    I enjoy challenging myself, solving problems,
+                    and learning something new along the way.
+                </p>
+
+                <p>
+                    My goal is to continue improving my skills,
+                    gain more experience, and discover new
+                    opportunities in the world of technology.
+                </p>
+
+                <a href="projects.html" class="btn btn-primary">
+                    Explore My Work
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS -->
+
+        <section class="skills-section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">WHAT I'M LEARNING</p>
+
+                <h2>My Skills & Interests</h2>
+
+                <p>
+                    These are some of the areas I'm interested
+                    in and continuing to develop.
+                </p>
+
+            </div>
+
+
+            <div class="service-grid">
+
+                <article class="service-card">
+
+                    <span class="service-number">01</span>
+
+                    <h3>HTML</h3>
+
+                    <p>
+                        Learning how to structure websites
+                        and organize content using HTML.
+                    </p>
+
+                </article>
+
+
+                <article class="service-card">
+
+                    <span class="service-number">02</span>
+
+                    <h3>CSS</h3>
+
+                    <p>
+                        Exploring website styling, layouts,
+                        colors, and responsive design.
+                    </p>
+
+                </article>
+
+
+                <article class="service-card">
+
+                    <span class="service-number">03</span>
+
+                    <h3>JavaScript</h3>
+
+                    <p>
+                        Developing interactive website features
+                        and learning programming fundamentals.
+                    </p>
+
+                </article>
+
+
+                <article class="service-card">
+
+                    <span class="service-number">04</span>
+
+                    <h3>Technology</h3>
+
+                    <p>
+                        Exploring computers, digital tools,
+                        and new technologies.
+                    </p>
+
+                </article>
+
+
+                <article class="service-card">
+
+                    <span class="service-number">05</span>
+
+                    <h3>Problem Solving</h3>
+
+                    <p>
+                        Learning how to approach challenges,
+                        find solutions, and improve my work.
+                    </p>
+
+                </article>
+
+
+                <article class="service-card">
+
+                    <span class="service-number">06</span>
+
+                    <h3>Creativity</h3>
+
+                    <p>
+                        Enjoying creative ideas, visual design,
+                        and bringing concepts to life.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section class="contact-section">
+
+            <div class="contact-info">
+
+                <p class="eyebrow">GET IN TOUCH</p>
+
+                <h2>Let's Connect!</h2>
+
+                <p>
+                    Thanks for taking the time to visit my
+                    portfolio. If you'd like to reach out,
+                    have a question, or learn more about
+                    my work, feel free to send me a message.
+                </p>
+
+                <p>
+                    I look forward to connecting with you!
+                </p>
+
+            </div>
+
+
+            <!-- CONTACT FORM -->
+
+            <form class="contact-form"
+                  id="contact-form"
+                  novalidate>
+
+                <h2>Send Me a Message</h2>
+
+                <p>
+                    Fields marked with an asterisk (*) are required.
+                </p>
+
+
+                <div class="form-group">
+
+                    <label for="name">Your Name *</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        autocomplete="name"
+                        required
+                        minlength="2"
+                        aria-describedby="name-error"
+                    >
+
+                    <span class="error-message"
+                          id="name-error"></span>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">Email Address *</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        autocomplete="email"
+                        required
+                        aria-describedby="email-error"
+                    >
+
+                    <span class="error-message"
+                          id="email-error"></span>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="subject">Subject *</label>
+
+                    <input
+                        type="text"
+                        id="subject"
+                        name="subject"
+                        required
+                        minlength="3"
+                        aria-describedby="subject-error"
+                    >
+
+                    <span class="error-message"
+                          id="subject-error"></span>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="message">Your Message *</label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="6"
+                        required
+                        minlength="10"
+                        aria-describedby="message-error"
+                    ></textarea>
+
+                    <span class="error-message"
+                          id="message-error"></span>
+
+                </div>
+
+
+                <button type="submit" class="btn btn-primary">
+                    Send Message
+                </button>
+
+
+                <p id="form-status"
+                   role="status"
+                   aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+
+        <!-- CLOSING SECTION -->
+
+        <section class="cta-section">
+
+            <p class="eyebrow">THANK YOU</p>
+
+            <h2>Thanks for visiting my portfolio!</h2>
+
+            <p>
+                I'm excited to keep learning, growing,
+                and exploring everything technology has to offer.
+            </p>
+
+            <a href="projects.html" class="btn btn-light">
+                View My Projects
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <p>© 2026 Colten Ford. All rights reserved.</p>
+
+        <p>Designed with creativity and purpose.</p>
+
+    </footer>
+
+</body>
+
+</html>
