@@ -1,0 +1,369 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore Colten Ford's journey into technology, computer work, web development and creative learning.">
+
+    <title>My Work | Colten Ford</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="site-header">
+
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a href="index.html" class="logo">
+                Colten<span>.</span>
+            </a>
+
+            <button class="menu-toggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="projects.html" aria-current="page">Projects</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">About / Contact</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- PAGE INTRODUCTION -->
+
+        <section class="page-banner">
+
+            <p class="eyebrow">MY PORTFOLIO</p>
+
+            <h1>My Work & Journey</h1>
+
+            <p>
+                Welcome to my portfolio! This page highlights
+                my interest in technology, computers, creativity,
+                and my journey toward developing new digital skills.
+            </p>
+
+        </section>
+
+
+        <!-- MY JOURNEY -->
+
+        <section class="projects-section">
+
+            <div class="filter-container">
+
+                <p class="eyebrow">BEHIND THE SCREEN</p>
+
+                <h2>My Journey Into Technology</h2>
+
+                <p>
+                    Technology is something I enjoy exploring
+                    and learning more about. From working on
+                    computers to developing new skills, these
+                    photos capture my interest in the digital world.
+                </p>
+
+                <!-- FILTER BUTTONS -->
+
+                <div class="filter-buttons">
+
+                    <button class="filter-btn active"
+                            data-filter="all"
+                            aria-pressed="true">
+                        All Photos
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="workspace"
+                            aria-pressed="false">
+                        My Workspace
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="learning"
+                            aria-pressed="false">
+                        Learning
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="creativity"
+                            aria-pressed="false">
+                        Creativity
+                    </button>
+
+                </div>
+
+                <p id="filter-status" aria-live="polite">
+                    Showing 4 photos.
+                </p>
+
+            </div>
+
+
+            <!-- PHOTO GALLERY -->
+
+            <div class="projects-grid">
+
+
+                <!-- PHOTO 1 -->
+
+                <article class="project-card"
+                         data-category="workspace">
+
+                    <img
+                        src="images/project-1.jpg"
+                        alt="Colten working at a computer in his workspace"
+                        width="600"
+                        height="400"
+                        loading="lazy"
+                    >
+
+                    <div class="project-info">
+
+                        <p class="project-category">MY WORKSPACE</p>
+
+                        <h3>Where Ideas Begin</h3>
+
+                        <p>
+                            My workspace is where I explore technology,
+                            work on computers, develop ideas, and
+                            continue learning new skills.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PHOTO 2 -->
+
+                <article class="project-card"
+                         data-category="learning">
+
+                    <img
+                        src="images/project-2.jpg"
+                        alt="Colten using a computer to learn about technology"
+                        width="600"
+                        height="400"
+                        loading="lazy"
+                    >
+
+                    <div class="project-info">
+
+                        <p class="project-category">LEARNING</p>
+
+                        <h3>Learning Through Technology</h3>
+
+                        <p>
+                            I enjoy learning about computers,
+                            exploring web development, and
+                            improving my understanding of
+                            digital technology.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PHOTO 3 -->
+
+                <article class="project-card"
+                         data-category="creativity">
+
+                    <img
+                        src="images/project-3.jpg"
+                        alt="Colten working creatively on a computer"
+                        width="600"
+                        height="400"
+                        loading="lazy"
+                    >
+
+                    <div class="project-info">
+
+                        <p class="project-category">CREATIVITY</p>
+
+                        <h3>Turning Ideas Into Reality</h3>
+
+                        <p>
+                            I enjoy using technology as a tool
+                            for creativity, problem-solving,
+                            and bringing new ideas to life.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PHOTO 4 -->
+
+                <article class="project-card"
+                         data-category="workspace">
+
+                    <img
+                        src="images/project-4.jpg"
+                        alt="Colten developing his computer and technology skills"
+                        width="600"
+                        height="400"
+                        loading="lazy"
+                    >
+
+                    <div class="project-info">
+
+                        <p class="project-category">MY JOURNEY</p>
+
+                        <h3>Growing My Skills</h3>
+
+                        <p>
+                            Every project and learning experience
+                            helps me grow my computer, technology,
+                            and digital skills.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- MY GOALS -->
+
+        <section class="services-section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">LOOKING AHEAD</p>
+
+                <h2>What I'm Working Toward</h2>
+
+                <p>
+                    I'm excited to continue learning,
+                    challenging myself, and discovering
+                    new opportunities in technology.
+                </p>
+
+            </div>
+
+
+            <div class="service-grid">
+
+                <article class="service-card">
+
+                    <span class="service-number">01</span>
+
+                    <h3>Web Development</h3>
+
+                    <p>
+                        Improving my knowledge of HTML,
+                        CSS, JavaScript, and building
+                        responsive websites.
+                    </p>
+
+                </article>
+
+
+                <article class="service-card">
+
+                    <span class="service-number">02</span>
+
+                    <h3>Technology</h3>
+
+                    <p>
+                        Exploring computers, digital tools,
+                        and new technologies that help
+                        solve everyday problems.
+                    </p>
+
+                </article>
+
+
+                <article class="service-card">
+
+                    <span class="service-number">03</span>
+
+                    <h3>Personal Growth</h3>
+
+                    <p>
+                        Continuing to learn, build confidence,
+                        and develop skills that will help
+                        me in future opportunities.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT CTA -->
+
+        <section class="cta-section">
+
+            <p class="eyebrow">LET'S CONNECT</p>
+
+            <h2>Thanks for checking out my work!</h2>
+
+            <p>
+                Want to learn more about me?
+                Visit my About and Contact page.
+            </p>
+
+            <a href="contact.html" class="btn btn-light">
+                Get In Touch
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <p>© 2026 Colten Ford. All rights reserved.</p>
+
+        <p>Designed with creativity and purpose.</p>
+
+    </footer>
+
+</body>
+
+</html>
